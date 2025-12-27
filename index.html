@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>tunuevocamino</title>
+	<style>
+@import url('https://fonts.googleapis.com/css2?family=Amarna:ital,wght@0,100..700;1,100..700&display=swap');
+</style>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Amarna', sans-serif;
+            background-color: #f6efe9;
+        }
+
+        /* Contenedor general */
+        .container {
+            display: flex;
+            height: 100vh;
+        }
+
+        /* Barra lateral */
+        .sidebar {
+            width: 160px;
+            background: linear-gradient(180deg, #d8b4a0, #eac7c1);
+            padding: 30px 20px;
+            box-shadow: 4px 0 10px rgba(0,0,0,0.08);
+        }
+
+        .sidebar a {
+            display: block;
+            text-decoration: none;
+            color: #5a3e36;
+            margin: 20px 0;
+            font-size: 14px;
+            font-weight: 700;
+            transition: 0.3s;
+			text-transform: uppercase;
+        }
+
+        .sidebar a:hover {
+            color: #8a5a44;
+            transform: translateX(5px);
+        }
+
+        /* Área principal */
+        .main {
+            flex: 1;
+            padding: 40px;
+        }
+
+        /* Encabezado superior */
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        /* Foto */
+        .photo {
+            width: 160px;
+            height: 160px;
+            background-color: #e6c1b3;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Barra de texto */
+        .text-bar {
+            flex: 1;
+            background: linear-gradient(90deg, #f1c6d3, #e7b9a9);
+            padding: 30px;
+            border-radius: 20px;
+            color: #4b2e2a;
+            font-size: 20px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Barra lateral -->
+    <div class="sidebar">    <div class="photo">
+                <!-- Reemplazá "foto.jpg" por tu imagen -->
+                <img src="foto.jpg" alt="Mi foto">
+            </div>
+        <a href="#">Trayectoria</a>
+        <a href="#">Acompañamiento</a>
+        <a href="#">Talleres y formaciones</a>
+        <a href="#">Atención individualizada</a>
+        <a href="#">Valija de herramientas</a>
+    </div>
+
+    <!-- Contenido principal -->
+    <div class="main">
+        <div class="header">
+            <!-- Foto -->
+        
+
+            <!-- Barra de texto -->
+            <div class="text-bar">
+                Bienvenida/o a este espacio de acompañamiento, aprendizaje y construcción personal.
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
